@@ -1,0 +1,1 @@
+This project is part of the AirBnB clone series. It extends the console-based AirBnB clone by integrating a MySQL database for storage. The goal is to replace file storage with a relational database, allowing for better data management, scalability, and interaction between objects.
